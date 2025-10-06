@@ -1,0 +1,10 @@
+# Ignorar dependências e banco local
+node_modules/
+loja.db
+
+# Logs e outros arquivos temporários
+*.log
+.env
+
+# Sistema do VS Code
+.vscode/
